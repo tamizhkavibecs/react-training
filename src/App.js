@@ -1,23 +1,35 @@
-import logo from './logo.svg';
+
 import './App.css';
+// import Child1 from './components/Child1';
+// import Child2 from './components/Child2';
+// import ContextApi from './components/ContextApi';
+// import Parent from './components/Parent';
+import ControlledComp from './components/ControlledComp';
+import ReactHookFormComp from './components/ReactHookFormComp';
+import UnControlledComp from './components/UnControlledComp';
+
 
 function App() {
+  const customer1 = {
+    name: "Tamizh",
+    age: 24,
+    designation: "software Engineer"
+  }
+  const customer2 = {
+    name: "Kavi",
+    age: 25,
+    designation: "software Testing"
+  }
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      {/* <Child1 customer={customer1} />
+      <Child2 customer={customer2} />
+      <Parent />
+      <ContextApi /> */}
+      <ControlledComp />
+      <UnControlledComp />
+      {/* <ReactHookFormComp /> */}
+
     </div>
   );
 }
