@@ -1,0 +1,36 @@
+{
+  "products": [
+    {
+      "productName": "oil",
+      "price": "145",
+      "id": "29ac"
+    },
+    {
+      "id": "1e35",
+      "productName": "biscut",
+      "price": "34"
+    },
+    {
+      "id": "cf39",
+      "productName": "Charger",
+      "price": "999"
+    },
+    {
+      "id": "b8d9",
+      "productName": "Mobile",
+      "price": "11999"
+    }
+  ],
+  "users": [
+    {
+      "userName": "Ambatti",
+      "salary": "50000",
+      "id": "8dc3"
+    },
+    {
+      "id": "d7f4",
+      "userName": "Joey",
+      "salary": "28000"
+    }
+  ]
+}

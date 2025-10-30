@@ -1,25 +1,42 @@
-import logo from './logo.svg';
 import './App.css';
+// import BookList from './BookList'
+// import CalculatorParent from './CalculatorParent';
+// import Products from './Products';
+// import Users from './Users';
+// import UsersApi from './UsersApi';
+// import { ProductProvider } from './ProductProvider';
+// import ProductChild from './ProductChild';
+// import ReactHookForm from './ReactHookForm';
+// import ProductRegisterForm from './ProductRegisterForm';
+// import { UserProvider } from './UserProvider';
+// import UserTable from './UserTable';
+import JsonServer from './JsonServer';
+import JsonServerUser from './JsonServerUsers';
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    return (
+
+        <>
+            {/* <div>
+                <CalculatorParent />
+            </div> */}
+            {/* <UsersApi /> */}
+            {/* <Products /> */}
+            {/* <UserProvider>
+                <UserTable />
+            </UserProvider>
+            <ProductProvider>
+                <ProductChild />
+            </ProductProvider>
+            <ReactHookForm />
+            <ProductRegisterForm /> */}
+            <JsonServer />
+            <JsonServerUser />
+
+
+
+        </>
+    )
 }
 
 export default App;
