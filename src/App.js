@@ -1,24 +1,24 @@
-import logo from './logo.svg';
+
 import './App.css';
+import { useDispatch, useSelector } from 'react-redux';
+import { buyBook } from './redux/actions/bookActions';
+import OtherBookComp from './components/OtherBookComp';
+import PenComp from './components/PenComp';
 
 function App() {
+  const numOfBooks = useSelector(state => state.numOfBooks)
+  const dispatch = useDispatch()
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <h3>HCL BOOKS STORE</h3>
+      <p>Number of Books : {numOfBooks}</p>
+      <button onClick={() => dispatch(buyBook())}>Buy Book </button>
+      <hr />
+      <OtherBookComp />
+      <hr />
+      <PenComp />
+    </>
   );
 }
 
